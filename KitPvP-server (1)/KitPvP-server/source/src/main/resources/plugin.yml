@@ -1,0 +1,20 @@
+name: KitPvP
+version: '1.0'
+main: kitpvp.KitPvp
+api-version: '1.21.11'
+load: POSTWORLD
+commands:
+  kit: { description: Choose a kit, usage: "/kit [name]" }
+  mykit: { description: Build your own kits }
+  play: { description: Enter the arena with your kit }
+  lobby: { description: Return to the lobby }
+  music: { description: Music on off skip, usage: "/music [on|off|skip]" }
+  nickskin: { description: Kit nick and skin preference, usage: "/nickskin [on|off|ask]" }
+  stats: { description: Your kills }
+  announce: { description: Announcement menu, permission: kitpvp.admin }
+  oppower: { description: Toggle operator powers, permission: kitpvp.admin }
+  orbital: { description: Get the orbital strike cannon, permission: kitpvp.admin }
+  kitadmin: { description: Manage kits, permission: kitpvp.admin, usage: "/kitadmin <save|add|delete|load|icon|lock|skin|list>" }
+  kitpvp: { description: Manage maps and crown, permission: kitpvp.admin, usage: "/kitpvp <nextmap|cleanup|crown|addspawn|clearspawns|status>" }
+permissions:
+  kitpvp.admin: { default: op }

@@ -1,0 +1,83 @@
+{
+  "music.flamefrags": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/flamefrags",
+        "stream": true
+      }
+    ]
+  },
+  "music.playful_massacre": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/playful_massacre",
+        "stream": true
+      }
+    ]
+  },
+  "music.chaos_construct": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/chaos_construct",
+        "stream": true
+      }
+    ]
+  },
+  "music.broken_sky": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/broken_sky",
+        "stream": true
+      }
+    ]
+  },
+  "music.decisive_battle": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/decisive_battle",
+        "stream": true
+      }
+    ]
+  },
+  "music.rematch": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/rematch",
+        "stream": true
+      }
+    ]
+  },
+  "music.rivals": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/rivals",
+        "stream": true
+      }
+    ]
+  },
+  "music.tiny_rat_battle": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/tiny_rat_battle",
+        "stream": true
+      }
+    ]
+  },
+  "music.mechanical_god": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "kitpvp:music/mechanical_god",
+        "stream": true
+      }
+    ]
+  }
+}

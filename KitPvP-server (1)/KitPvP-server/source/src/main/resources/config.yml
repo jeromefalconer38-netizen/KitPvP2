@@ -1,0 +1,30 @@
+map-rotation-minutes: 60
+cleanup-minutes: 20
+crown-minutes: 20
+crown-min-players: 2
+crown-crit-damage: 5.0      # health points (2 = 1 heart). Minimum damage of a crowned sword crit.
+cart-max-damage: 9.0        # 4.5 hearts per TNT minecart explosion
+random-spawn-radius: 60     # around the middle of the map, unless you use /kitpvp addspawn
+custom-kit-slots: 3
+op-powers:                  # levels as shown in game (2 = II)
+  strength: 2
+  speed: 2
+  resistance: 2
+  reach: 10
+orbital:
+  cooldown-seconds: 15
+  rings: 4
+  ring-spacing: 4
+resource-pack:
+  url: ""                   # direct download link to your music pack (optional)
+  sha1: ""
+music:                      # 'seconds' = real length of each .ogg, so the next one starts on time
+  - { id: flamefrags, name: "Music for FlameFrags - Nombra 101", seconds: 180 }
+  - { id: playful_massacre, name: "Playful Massacre - Azali", seconds: 180 }
+  - { id: chaos_construct, name: "Chaos Construct - Azali", seconds: 180 }
+  - { id: broken_sky, name: "Battle Under a Broken Sky - Azali", seconds: 180 }
+  - { id: decisive_battle, name: "Decisive Battle - Azali", seconds: 180 }
+  - { id: rematch, name: "Rematch - Azali", seconds: 180 }
+  - { id: rivals, name: "Rivals - Azali", seconds: 180 }
+  - { id: tiny_rat_battle, name: "Tiny Rat Battle - Azali", seconds: 180 }
+  - { id: mechanical_god, name: "Mechanical God - Azali", seconds: 180 }
